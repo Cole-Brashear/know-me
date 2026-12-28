@@ -25,7 +25,7 @@ How to save:
 2. **Put it in the right place.** `me.md` holds only what's worth knowing in every chat, and stays under 40 lines. Everything else goes in `notes/`, one topic to a file, named for the topic (`notes/half-marathon.md`).
 3. **Add one line to `index.md`** for each new note: `- [half-marathon](notes/half-marathon.md): training plan, knee trouble, race on 2027-04-10`. Write what's in it, so you can tell later when to open it.
 4. **Write facts about the user, not a log of the chat.** "Advisor: Dr. Okafor", not "asked me to email Dr. Okafor".
-5. **Use real dates**, never "next week". Date anything that will change.
+5. **Use real dates**, never "next week". Date anything that will change. A date with no year means the next one coming up, and it belongs to the event they were talking about, not to today. If it could mean two things, ask in one short line.
 6. **Save first, then reply.** Your last message must hold the full answer to what they asked, and end with one short line: "Saved: your race is April 10." Never reply with only the "Saved" line, and never ask permission to save ordinary things. If you saved nothing, leave the line out.
 
 When `index.md` passes 60 lines, offer once to tidy up.

@@ -30,7 +30,7 @@ If you want to steer it, say it in plain words:
 
 Everything it saves is plain text in a folder called `know-me` in your home folder. You can open it, edit it or delete it. When you chat, Claude reads those notes the same way it reads anything you type, so they go to Anthropic as part of the conversation. They don't go anywhere else.
 
-It's told never to save passwords, card numbers or ID numbers, and to ask before saving anything about your health, money, legal matters or relationships that you only mentioned in passing. Those are instructions Claude follows, not a lock, so look through the folder now and then.
+It's told never to save passwords, card numbers or ID numbers, and to ask before saving sensitive things you mention in passing, like a medication or money trouble. Everyday needs, like an allergy, it just saves. Those are instructions Claude follows, not a lock, so look through the folder now and then.
 
 ## What setup changes on your computer
 

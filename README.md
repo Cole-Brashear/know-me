@@ -10,7 +10,7 @@ Open [Claude Code](https://claude.com/claude-code) and paste this:
 Install the Know Me skill from https://github.com/Cole-Brashear/know-me into ~/.claude/skills, then set it up for me.
 ```
 
-That's the whole setup. It takes about two minutes.
+Claude will ask permission to download and copy the files, so click **Allow** when it does. Then it asks you three questions, and that's the whole setup.
 
 ## Then just talk
 
